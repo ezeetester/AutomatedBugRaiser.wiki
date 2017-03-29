@@ -17,3 +17,5 @@ AutomatedBugRaiser, aims to save a tester's valuable time by preparing the docum
 Upon looking at the video it is hoped that finding issues when a tester "defocuses" on 2nd or multiple views could also surface..hopefully.
 Last but not the least it could be useful as proof of test execution.
 
+What environment does the current script work?
+The current script and Java program work on Ubuntu Studio 16.10
