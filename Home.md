@@ -22,8 +22,11 @@ Last but not the least it could be useful as proof of test execution.
 The current script and Java program work on Ubuntu Studio 16.10, Java 1.8, xdotool
 
 ### What is the status of the project?
-Right now we are able to address point 2, 3, and 4 from the Question (What is AutomatedBugRaiser)
-Moving on we would like to use it
-  a. In a Selenium WebDriver test
-  b. Collect logs of a specific app under test
+Right now we are able to address point 2, 3, and 4 from the Question (What is AutomatedBugRaiser?).
+Moving on, we would like to use it as follows
+
+  a. In a Selenium WebDriver test  
+
+  b. Collect logs of a specific app under test  
+
    
