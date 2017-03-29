@@ -1,6 +1,6 @@
 Welcome to the AutomatedBugRaiser wiki!
 
-What is AutomatedBugRaiser?
+**What is AutomatedBugRaiser?**
 Automation of Tests that "check" is a good idea.  Moving one step forward, when these checks fail is to raise a defect.
 A framework like TestNG allows you retries to confirm whether the check has failed.  A lot of information such as
 
@@ -12,7 +12,8 @@ A framework like TestNG allows you retries to confirm whether the check has fail
 All  the above steps can be run using  a Shell script, run from a Java program.  This could be useful in Selenium Automation.  Once the tests are run, the tester can just have one look at the failed tests before raising the issue.
 Hopefully this will save time.
 
-What problem does this solve?
+**What problem does this solve?**
 AutomatedBugRaiser, aims to save a tester's valuable time by preparing the documentation (or most of it) before she raises a bug.  Since there are no steps to be written, a screencapture video will always show how a test was executed.
 Upon looking at the video it is hoped that finding issues when a tester "defocuses" on 2nd or multiple views could also surface..hopefully.
 Last but not the least it could be useful as proof of test execution.
+
