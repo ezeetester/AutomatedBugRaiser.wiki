@@ -19,3 +19,8 @@ Last but not the least it could be useful as proof of test execution.
 
 What environment does the current script work?
 The current script and Java program work on Ubuntu Studio 16.10
+What is the status of the project?
+Right now we are able to address point 2, 3, and 4 from the Question (What is AutomatedBugRaiser)
+Moving on we would like to use it
+  a. In a Selenium WebDriver test
+  b. Collect logs of a specific app under test
