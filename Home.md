@@ -14,7 +14,9 @@ All  the above steps can be run using  a Shell script, run from a Java program. 
 Hopefully this will save time.
 
 ### **What problem does this solve?**
-AutomatedBugRaiser, aims to save a tester's valuable time by preparing the documentation (or most of it) before she raises a bug.  1.Since there are no steps to be written, a screencapture video will always show how a test was executed.  
+AutomatedBugRaiser, aims to save a tester's valuable time by preparing the documentation (or most of it) before she raises a bug.  
+
+1.Since there are no steps to be written, a screencapture video will always show how a test was executed.  
 
 2.Upon looking at the video it is hoped that finding issues when a tester "defocuses" on 2nd or multiple views could also surface..hopefully.  
  
