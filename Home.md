@@ -14,9 +14,10 @@ All  the above steps can be run using  a Shell script, run from a Java program. 
 Hopefully this will save time.
 
 ### **What problem does this solve?**
-AutomatedBugRaiser, aims to save a tester's valuable time by preparing the documentation (or most of it) before she raises a bug.  Since there are no steps to be written, a screencapture video will always show how a test was executed.
-Upon looking at the video it is hoped that finding issues when a tester "defocuses" on 2nd or multiple views could also surface..hopefully.
-Last but not the least it could be useful as proof of test execution.
+AutomatedBugRaiser, aims to save a tester's valuable time by preparing the documentation (or most of it) before she raises a bug.  1.Since there are no steps to be written, a screencapture video will always show how a test was executed.  
+
+2.Upon looking at the video it is hoped that finding issues when a tester "defocuses" on 2nd or multiple views could also surface..hopefully.  
+3.Last but not the least it could be useful as proof of test execution.
 
 ### What environment does the current script work?
 The current script and Java program work on Ubuntu Studio 16.10, Java 1.8, xdotool
