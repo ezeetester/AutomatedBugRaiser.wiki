@@ -17,6 +17,7 @@ Hopefully this will save time.
 AutomatedBugRaiser, aims to save a tester's valuable time by preparing the documentation (or most of it) before she raises a bug.  1.Since there are no steps to be written, a screencapture video will always show how a test was executed.  
 
 2.Upon looking at the video it is hoped that finding issues when a tester "defocuses" on 2nd or multiple views could also surface..hopefully.  
+ 
 3.Last but not the least it could be useful as proof of test execution.
 
 ### What environment does the current script work?
