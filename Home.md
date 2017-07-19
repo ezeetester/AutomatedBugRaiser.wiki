@@ -1,4 +1,4 @@
-# # Welcome to the AutomatedBugRaiser wiki!
+# # AutomatedBugRaiser
 
 ### **What is AutomatedBugRaiser?**
 
