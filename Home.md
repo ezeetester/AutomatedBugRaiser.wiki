@@ -2,16 +2,16 @@
 
 ### **What is AutomatedBugRaiser?**
 
-Automation of Tests that "check" is a good idea.  Moving one step forward, when these checks fail is to raise a defect.
-A framework like TestNG allows you retries to confirm whether the check has failed.  A lot of information such as
+Automation of Tests that "check" is a good idea.  Moving one step forward, when these checks fail, is to raise a bug.
+A lot of information such as:
 
 1. A descriptive Bug title
 2. System info
 3. Browser info
 4. Steps to reproduce (A video recording). Vokoscreen on Linux Ubuntu Studio
-5. Logs
-All  the above steps can be run using  a Shell script, run from a Java program.  This could be useful in Selenium Automation.  Once the tests are run, the tester can just have one look at the failed tests before raising the issue.
-Hopefully this will save time.
+5. Logs  
+
+can be obtained using a Shell script, run from a Java program.  One example of this could be useful in Selenium Webdriver Automation.  Once the tests are run, the tester can just have one look at the failed tests before raising the issue. Imagine a situation when there are several failed tests over several failed test cycles, such an approach could hopefully save time.
 
 ### **What problem does this solve?**
 AutomatedBugRaiser, aims to save a tester's valuable time by preparing the documentation (or most of it) before she raises a bug.  
