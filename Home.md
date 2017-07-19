@@ -11,7 +11,7 @@ A lot of information such as:
 4. Steps to reproduce (A video recording). Vokoscreen on Linux Ubuntu Studio
 5. Logs  
 
-can be obtained using a Shell script, run from a Java program.  One example of this could be useful in Selenium Webdriver Automation.  Once the tests are run, the tester can just have one look at the failed tests before raising the issue. Imagine a situation when there are several failed tests over several failed test cycles, such an approach could hopefully save time.
+which are needed to raise a bug can be obtained using a shell script, run from a Java program.  One example of this could be useful in Selenium Webdriver Automation.  Once the tests are run, the tester can just have one look at the failed tests before raising the issue. Imagine a situation when there are several failed tests over several failed test cycles, such an approach could hopefully save time.
 
 ### **What problem does this solve?**
 AutomatedBugRaiser, aims to save a tester's valuable time by preparing the documentation (or most of it) before she raises a bug.  
