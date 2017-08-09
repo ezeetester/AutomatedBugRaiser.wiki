@@ -36,4 +36,7 @@ Moving on, we would like to use it as follows
 
   b. Collect logs of a specific app under test  
 
-   
+System requirements:
+Linux 64 bit
+Java 1.8
+byzanz screenrecorder
