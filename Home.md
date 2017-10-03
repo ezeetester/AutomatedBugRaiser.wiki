@@ -24,7 +24,7 @@ AutomatedBugRaiser, aims to save a tester's valuable time by preparing the docum
 3. Last but not the least it could be useful as proof of test execution.
 
 ### What environment does the current script work?
-The current script and Java program work on Ubuntu Studio 16.10, Java 1.8, xdotool
+The current script and Java program work on Ubuntu Studio 16.10, Java 1.8
 
 ### How do I use this?
 You can just use the Java code and script file in your tests. Some automated tests are written in Java. You could add or remove any system calls depending on what kind of information you want while your test is running.
