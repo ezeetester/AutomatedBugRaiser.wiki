@@ -24,7 +24,7 @@ AutomatedBugRaiser, aims to save a tester's valuable time by preparing the docum
 3. Last but not the least it could be useful as proof of test execution.
 
 ### What environment does the current script work?
-The current script and Java program work on Ubuntu Studio 16.10, Java 1.8
+The current script and Java program work on Ubuntu Studio 20, Java 1.8
 
 ### How do I use this?
 You can just use the Java code and script file in your tests. Some automated tests are written in Java. You could add or remove any system calls depending on what kind of information you want while your test is running.
@@ -36,12 +36,12 @@ Moving on, we would like to use it as follows
 
   a. In a Selenium WebDriver test  - Done (Please see BugRaiserSource)
 
-  b. Collect logs of a specific app under test  
+  b.  
 
 System requirements:
-Linux 64 bit
+Linux 64 bit Ubuntu 20
 Java 1.8
-byzanz screenrecorder
+recordmydesktop
 Selenium 3.5.3
 GeckoDriver 0.16
 Firefox 54
